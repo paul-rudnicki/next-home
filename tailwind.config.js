@@ -8,7 +8,9 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
+        // font-heading
         heading: ["Aboreto", "cursive"],
+        // font-body
         body: ["Poppins", "sans-serif"],
       },
     },
